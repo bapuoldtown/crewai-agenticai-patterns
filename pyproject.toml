@@ -1,0 +1,18 @@
+[project]
+name = "base-ai-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "agentops>=0.4.21",
+    "crewai>=1.9.3",
+    "crewai-tools>=1.9.3",
+    "fastapi>=0.134.0",
+    "langchain>=1.2.10",
+    "langchain-community>=0.4.1",
+    "langchain-ollama>=1.0.1",
+    "langgraph>=1.0.10",
+    "litellm>=1.75.3",
+    "pydantic>=2.11.10",
+]
